@@ -4547,6 +4547,13 @@ let db = [
     url: '',
   },
   {
+    name: 'Heatran-Mega',
+    nameKo: '메가히드런',
+    code: '',
+    type: ['fire', 'steel'],
+    url: '',
+  },
+  {
     name: 'Regigigas',
     nameKo: '레지기가스',
     code: '',
@@ -9281,6 +9288,13 @@ let db = [
   {
     name: 'Tatsugiri-Stretchy',
     nameKo: '싸리용-뻗은모습',
+    code: '',
+    type: ['dragon', 'water'],
+    url: '',
+  },
+  {
+    name: 'Tatsugiri-Mega',
+    nameKo: '메가싸리용',
     code: '',
     type: ['dragon', 'water'],
     url: '',
